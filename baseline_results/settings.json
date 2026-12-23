@@ -1,0 +1,62 @@
+{
+  "dataset": "sklearn.datasets.load_digits",
+  "scaling": "float32 pixels divided by 16",
+  "split": {
+    "test_seed": 42,
+    "validation_seed": 43,
+    "train": 1149,
+    "validation": 288,
+    "test": 360,
+    "stratified": true
+  },
+  "label_noise": 0,
+  "epochs": 100,
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "shuffle_seed": "2000 + model seed",
+  "model": {
+    "hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "learning_rate_init": 0.003,
+    "batch_size": 64,
+    "alpha": 0.0001,
+    "shuffle": false,
+    "early_stopping": false
+  },
+  "trainable_parameters": 17226,
+  "classes": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "primary_metric": "mean validation accuracy (%) at epoch 100",
+  "test_evaluated": false,
+  "device": "CPU",
+  "threads": 1,
+  "machine": "x86_64",
+  "run_seconds": 16.696442999999988,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "matplotlib": "3.10.0",
+    "scikit-learn": "1.6.1",
+    "threadpoolctl": "3.8.0"
+  }
+}

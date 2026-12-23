@@ -1,0 +1,58 @@
+{
+  "model": {
+    "hidden_layer_sizes": [
+      128,
+      64
+    ],
+    "activation": "relu",
+    "solver": "adam",
+    "learning_rate_init": 0.003,
+    "batch_size": 64,
+    "alpha": 0.0001,
+    "shuffle": false,
+    "early_stopping": false
+  },
+  "seeds": [
+    10,
+    11,
+    12,
+    13,
+    14
+  ],
+  "epochs": 100,
+  "noise_rates": [
+    0.0,
+    0.2,
+    0.4
+  ],
+  "patience": 10,
+  "draws": 20,
+  "validation_sizes": [
+    30,
+    90,
+    288
+  ],
+  "dataset": "sklearn load_digits",
+  "split_seeds": [
+    42,
+    43
+  ],
+  "sizes": [
+    1149,
+    288,
+    360
+  ],
+  "cpu": "x86_64",
+  "threads": 1,
+  "python": "3.13.18",
+  "packages": {
+    "numpy": "2.4.6",
+    "pandas": "2.2.3",
+    "scipy": "1.16.3",
+    "sklearn": "1.6.1",
+    "matplotlib": "3.10.0",
+    "threadpoolctl": "3.8.0"
+  },
+  "fit_seconds": 48.307299059,
+  "baseline_check": null
+}
